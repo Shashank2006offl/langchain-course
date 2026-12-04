@@ -13,3 +13,6 @@ langchain-openai==0.1.17
 sentence-transformers>=5.3.0
 transformers==5.16.0
 einops
+langchain-chroma==0.1.2
+posthog==2.5.0
+faiss-cpu
