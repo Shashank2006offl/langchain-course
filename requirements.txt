@@ -16,3 +16,6 @@ einops
 langchain-chroma==0.1.2
 posthog==2.5.0
 faiss-cpu
+langchainhub
+langserve==0.2.2
+fastapi
