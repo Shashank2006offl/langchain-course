@@ -19,3 +19,4 @@ faiss-cpu
 langchainhub
 langserve==0.2.2
 fastapi
+langgraph==0.1.19
